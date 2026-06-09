@@ -1,0 +1,3 @@
+From redis:alpine
+
+ExPOSE 6379
